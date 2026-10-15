@@ -389,3 +389,98 @@ footer {
   .nav-links               { display: none; }
   .project-row             { grid-template-columns: 48px 1fr auto; gap: 1rem; }
 }
+
+/* ─── DÉMARCHE / COMPÉTENCES ────────────────────────────────── */
+#demarche { background: var(--c-cream); border-bottom: 2px solid var(--c-ink); }
+.skills-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.25rem; margin-top: 1rem;
+}
+.skill-card {
+  background: var(--c-sand);
+  border: 2px solid var(--c-ink);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: 3px 3px 0 var(--c-ink);
+  display: flex; flex-direction: column; gap: .6rem;
+}
+.skill-num { font-family: var(--font-mono); font-size: .75rem; color: var(--c-orange); }
+.skill-card h3 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 900; line-height: 1; }
+.skill-target {
+  font-size: .72rem; font-weight: 700; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--c-navy);
+}
+.skill-card p { color: var(--c-ink); font-size: .92rem; }
+.skill-card .skill-proof {
+  margin-top: auto; padding-top: .75rem;
+  border-top: 1.5px solid rgba(26,18,8,.15);
+  font-size: .8rem; color: var(--c-muted);
+}
+.skill-card .skill-proof::before { content: "Dans : "; font-weight: 700; color: var(--c-ink); }
+.skills-dev { margin-top: 2rem; color: var(--c-muted); font-size: .92rem; }
+.skills-dev b { color: var(--c-ink); }
+
+/* Cartes projets = vrais liens (accessibilité clavier) */
+a.project-row { color: inherit; text-decoration: none; }
+a.project-row:focus-visible,
+.btn:focus-visible, .contact-link:focus-visible, .nav-links a:focus-visible {
+  outline: 3px solid var(--c-orange); outline-offset: 4px; border-radius: var(--radius-md);
+}
+a.project-row:focus-visible .project-arrow { color: var(--c-orange); }
+
+/* Ajustements : pied de page lisible + mobile */
+footer p { color: rgba(245,240,232,.7); font-size: .85rem; }
+.project-tags-inline { flex-wrap: wrap; }
+@media (max-width: 600px) {
+  .about-stats { gap: .6rem; }
+  .stat-num { font-size: 1.5rem; }
+  .ptag { white-space: nowrap; }
+  footer { flex-direction: column; gap: .5rem; text-align: center; }
+}
+
+/* Couleur de chaque pilier (reprise dans les tags projets) */
+.skill-olive  { border-top: 6px solid var(--c-olive); }
+.skill-red    { border-top: 6px solid var(--c-red); }
+.skill-orange { border-top: 6px solid var(--c-orange); }
+.skill-navy   { border-top: 6px solid var(--c-navy); }
+.skill-olive .skill-num, .skill-olive h3   { color: var(--c-olive); }
+.skill-red .skill-num, .skill-red h3       { color: var(--c-red); }
+.skill-orange .skill-num, .skill-orange h3 { color: var(--c-orange); }
+.skill-navy .skill-num, .skill-navy h3     { color: var(--c-navy); }
+
+/* ─── MES RÉALISATIONS sur fond bleu (rappel de l'accueil) ─── */
+#projets { background: var(--c-navy); }
+#projets .section-tag   { color: var(--c-sand); }
+#projets .section-title { color: var(--c-cream); }
+#projets .project-row   { border-top-color: rgba(245,240,232,.25); }
+#projets .project-row:last-child { border-bottom-color: rgba(245,240,232,.25); }
+#projets .project-title { color: var(--c-cream); }
+#projets .project-num,
+#projets .project-meta,
+#projets .project-arrow { color: rgba(245,240,232,.75); }
+#projets .project-row:hover { background: rgba(245,240,232,.10); }
+#projets .project-row:hover .project-arrow,
+#projets .project-row:focus-visible .project-arrow { color: var(--c-sand); }
+#projets a.project-row:focus-visible { outline-color: var(--c-sand); }
+/* tags en pastilles : fond crème, texte à la couleur du pilier */
+#projets .ptag { background: var(--c-cream); border-color: var(--c-cream); }
+
+/* ─── CONTACT (refonte) ─── */
+.contact-grid {
+  display: grid; grid-template-columns: 1.1fr 1fr;
+  gap: 4rem; align-items: center;
+}
+.contact-intro p { color: var(--c-muted); margin-bottom: 1rem; max-width: 520px; }
+.contact-intro p b { color: var(--c-ink); }
+.contact-intro .hero-actions { margin-top: 1.5rem; }
+.cl-icon { color: var(--c-orange); }
+.cl-text { display: flex; flex-direction: column; line-height: 1.3; }
+.cl-label {
+  font-family: var(--font-mono); font-size: .68rem; font-weight: 400;
+  letter-spacing: .08em; text-transform: uppercase; color: var(--c-muted);
+}
+.contact-link { word-break: break-word; }
+.contact-place { margin-top: .5rem; font-size: .82rem; color: var(--c-muted); }
+@media (max-width: 900px) {
+  .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+}

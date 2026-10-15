@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projet 5</title>
+  <title>RestoStack · Camille Vignes</title>
   <link rel="icon" type="image/png" href="../favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -18,6 +18,7 @@
     <a href="../index.html" class="nav-logo">Camille Vignes</a>
     <ul class="nav-links">
       <li><a href="../index.html#about">À propos</a></li>
+      <li><a href="../index.html#demarche">Démarche</a></li>
       <li><a href="../index.html#projets">Projets</a></li>
       <li><a href="../index.html#contact" class="nav-cta">Contact</a></li>
     </ul>
@@ -27,20 +28,20 @@
   <section class="proj-hero">
     <div class="proj-hero-left">
       <a href="../index.html#projets" class="proj-back">← Retour aux projets</a>
-      <p class="proj-hero-tag">// Projet — 2026</p>
-      <h1 class="proj-hero-title">RestoStack — Ingénierie Logicielle & Agile</h1>
+      <p class="proj-hero-tag">// Projet 01 · 2026</p>
+      <h1 class="proj-hero-title">RestoStack : application de gestion de restaurant</h1>
       <div class="proj-hero-tags">
-        <span class="proj-hero-tag-item">Méthodologie Scrum</span>
+        <span class="proj-hero-tag-item">Scrum</span>
         <span class="proj-hero-tag-sep"><b>-</b></span>
-        <span class="proj-hero-tag-item">TypeScript & CSS</span>
+        <span class="proj-hero-tag-item">Gestion de produit</span>
         <span class="proj-hero-tag-sep"><b>-</b></span>
-        <span class="proj-hero-tag-item">Environnement Docker</span>
+        <span class="proj-hero-tag-item">Front-end React/TSX</span>
         <span class="proj-hero-tag-sep"><b>-</b></span>
         <span class="proj-hero-tag-item">Contexte international</span>
       </div>
     </div>
     <div class="proj-hero-right">
-        <img src="../Archive/restostack-admin.png" alt="aperçu projet" style="width:100%; height:100%; object-fit:contain; padding:2rem;" />
+        <img src="../Archive/restostack-admin.png" alt="Interface administrateur de l'application RestoStack" style="width:100%; height:100%; object-fit:contain; padding:2rem;" />
     </div>
   </section>
 
@@ -48,19 +49,19 @@
   <div class="proj-meta-bar">
     <div class="proj-meta-item">
       <span class="proj-meta-label">Contexte</span>
-      <span class="proj-meta-value">Echange international - FIUBA</span>
+      <span class="proj-meta-value">Semestre d'échange · FIUBA, Buenos Aires</span>
     </div>
     <div class="proj-meta-item">
       <span class="proj-meta-label">Année</span>
-      <span class="proj-meta-value">2026</span>
+      <span class="proj-meta-value">Mars – juillet 2026</span>
     </div>
     <div class="proj-meta-item">
       <span class="proj-meta-label">Rôle</span>
-      <span class="proj-meta-value">Intégratrice Front-end </span>
+      <span class="proj-meta-value">Développeuse front-end · cohérence de l'interface</span>
     </div>
     <div class="proj-meta-item">
-      <span class="proj-meta-label">Durée</span>
-      <span class="proj-meta-value">3 mois</span>
+      <span class="proj-meta-label">Équipe</span>
+      <span class="proj-meta-value">8 étudiants · 3 mois</span>
     </div>
    </div>
 
@@ -70,18 +71,19 @@
     <!-- Contexte -->
     <div class="proj-section">
       <h2 class="proj-section-title">Le contexte</h2>
-      <p>Réalisé lors de mon échange universitaire international à la FIUBA, ce projet consiste à concevoir et développer une <b>application complète</b> de gestion de restauration (RestoStack) en castillan (argentin). Ce projet suit une démarche rigoureuse d'ingénierie logicielle et de gestion de produit selon <b>la méthode Scrum</b>.</p>
-      <p>Actuellement en cours de finalisation pour une livraison fin juin 2026, le projet s'articule autour d'un rythme soutenu de sprints, de revues d'artefacts et de développement d'incréments logiciels validés chaque semaine face à notre <b>Product Owner</b>.</p>
+      <p>Pendant mon semestre d'échange à la FIUBA (Universidad de Buenos Aires), le cours de gestion de projet informatique nous demandait de concevoir et développer une <b>application complète en 3 mois</b>, selon la <b>méthode Scrum</b>. J'étais la seule étudiante étrangère d'une équipe de <b>8 étudiants argentins</b> : tout le travail se faisait en espagnol.</p>
+      <p>Nous avons choisi de créer RestoStack, une application de gestion de restaurant. Chaque semaine, nous présentions l'avancement du produit et de nos artefacts Scrum à notre <b>Product Owner</b>, un intervenant du cours.</p>
+      <p><b>Résultat :</b> une application fonctionnelle livrée en <b>7 sprints</b>, évaluée <b>8/10</b>.</p>
     </div>
 
     <!-- vidéo principale -->
     <div class="proj-image-block">
         <div class="proj-image-placeholder">
-        <iframe 
+        <iframe referrerpolicy="strict-origin-when-cross-origin" 
             width="560" 
             height="315" 
             src="https://www.youtube.com/embed/DTAVepaIkB0"
-            title="restostack cliente"
+            title="Démonstration de l'application RestoStack (vidéo 1 sur 2)"
             frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen>
@@ -96,29 +98,36 @@
         <div class="proj-step">
           <div class="proj-step-num">01</div>
           <div>
-            <div class="proj-step-title">Cadrage Produit & Alignement (Artefacts)</div>
-            <p>Immersion initiale dans la culture produit à travers la définition de la Product Vision, des Personas et de la matrice "No es - Es". Structuration du périmètre via l'établissement des Features, d'un User Story Mapping (USM), d'un WBS, du Cronograma initial et du Backlog de User Stories estimées collectivement au Planning Poker.</p>
+            <div class="proj-step-title">Cadrer le produit en équipe</div>
+            <p>Définition de la vision produit, des personas et de la matrice « Es / No es » pour fixer ce que l'application fait, et ce qu'elle ne fait pas. Découpage en fonctionnalités, <i>user story mapping</i> et backlog de <i>user stories</i> estimées ensemble au <i>planning poker</i>.</p>
           </div>
         </div>
         <div class="proj-step">
           <div class="proj-step-num">02</div>
           <div>
-            <div class="proj-step-title">Analyse Stratégique & Planification</div>
-            <p>Élaboration d'une cartographie complète des risques (identification et plans de contingence) et d'une analyse fine des coûts prévisionnels. Modélisation d'un plan de communication d'équipe et planification rigoureuse de la roadmap des sprints de développement.</p>
+            <div class="proj-step-title">Planifier et anticiper les risques</div>
+            <p>Découpage du travail (WBS), planning des sprints, cartographie des risques avec plans de contingence et estimation des coûts. Ce cadrage nous a permis de garder un périmètre réaliste pour 3 mois.</p>
           </div>
         </div>
         <div class="proj-step">
           <div class="proj-step-num">03</div>
           <div>
-            <div class="proj-step-title">Développement itératif & Pilotage</div>
-            <p>Lancement des cycles de développement en parfaite adéquation avec le plan établi. Suivi quotidien et visuel de la santé du projet à travers la mise à jour constante des graphiques de Burndown / Burnup Charts, le monitoring précis de l'avancée et la documentation continue des leçons apprises (Retrospectives).</p>
+            <div class="proj-step-title">Développer le front-end</div>
+            <p>Développement des pages de l'application en <b>React/TSX</b>, reliées au back-end en Java, auquel j'ai ponctuellement contribué. Toute l'application tournait dans un même environnement <b>Docker Compose</b>, que je découvrais. J'ai utilisé l'IA (Claude, Google Antigravity) pour accélérer le développement et apprendre plus vite.</p>
           </div>
         </div>
         <div class="proj-step">
           <div class="proj-step-num">04</div>
           <div>
-            <div class="proj-step-title">Gouvernance & Revues Hebdomadaires</div>
-            <p>Soutenances hebdomadaires face au Product Owner (intervenant) pour lui présenter la réactualisation dynamique de l'ensemble de nos artefacts méthodologiques ainsi que les fonctionnalités techniques développées et testées durant le sprint écoulé.</p>
+            <div class="proj-step-title">Garantir la cohérence de l'interface</div>
+            <p>À 8 développeurs, chacun codait ses pages avec ses propres habitudes. J'ai pris en charge l'<b>harmonisation de l'interface</b> : composants communs, couleurs, typographie et navigation identiques d'une page à l'autre, pour que l'application reste <b>homogène</b> d'une page à l'autre.</p>
+          </div>
+        </div>
+        <div class="proj-step">
+          <div class="proj-step-num">05</div>
+          <div>
+            <div class="proj-step-title">Livrer à chaque sprint</div>
+            <p>Sur 7 sprints : démonstration hebdomadaire des fonctionnalités au Product Owner, mise à jour des artefacts, suivi de l'avancement avec des graphiques <i>burndown / burnup</i>, et rétrospectives pour ajuster notre façon de travailler.</p>
           </div>
         </div>
       </div>
@@ -127,11 +136,11 @@
     <!-- Seconde vidéo -->
 <div class="proj-image-block">
     <div class="proj-image-placeholder">
-      <iframe 
+      <iframe referrerpolicy="strict-origin-when-cross-origin" 
         width="560" 
         height="315" 
         src="https://www.youtube.com/embed/beAFCsYafeo"
-        title="restostack cliente"
+        title="Démonstration de l'application RestoStack (vidéo 2 sur 2)"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         allowfullscreen>
@@ -141,14 +150,15 @@
 
     <!-- Mon code -->
     <div class="proj-image-block">
-        <img src="../Archive/restostack-code.png " alt="figma maiteou" style="width:100%; height:100%; object-fit:cover;"/>
+        <img src="../Archive/restostack-code.png" alt="Extrait de mon code front-end en TSX pour RestoStack" style="width:100%; height:100%; object-fit:cover;"/>
     </div>
 
     <!-- Apprentissages -->
     <div class="proj-section">
-      <h2 class="proj-section-title">Ce que j'ai appris</h2>
-      <p>RestoStack m'a permis d'assimiler toute la chaîne de valeur de <b>la gestion de produit agile</b> en environnement international. Au-delà du code (TypeScript/CSS), j'ai compris la valeur cruciale des artefacts de cadrage : un outil comme <b>l'User Story Mapping</b> ou le <b>WBS</b> ne sert pas juste de modèle théorique, il pilote l'effort de développement au jour le jour.</p>
-      <p>L'exercice d'analyse des risques et le suivi rigoureux par les <b>Burndown/Burnup charts</b> m'ont appris à piloter un projet par la donnée et à anticiper les dérives de scope. Enfin, les revues hebdomadaires intensives avec le PO ont développé ma capacité à argumenter mes choix de <b>conception techniques et méthodologiques</b> face à une partie prenante exigeante.</p>
+      <h2 class="proj-section-title">Ce que j'en retiens</h2>
+      <p><b>La cohérence ne vient pas toute seule.</b> Dans une grande équipe, il faut quelqu'un pour fixer des règles communes et les faire respecter. C'est le rôle que j'ai pris sur l'interface, et c'est là que j'ai compris l'intérêt concret d'un design system.</p>
+      <p><b>Les outils Scrum servent à décider.</b> Le <i>user story mapping</i>, le backlog ou le <i>burndown</i> nous ont surtout aidés à dire non à une fonctionnalité quand le sprint était plein. C'est en délimitant bien nos fonctionnalités que nous avons pu livrer une application qui fonctionne.</p>
+      <p><b>Communiquer dans une autre langue et une autre culture.</b> Travailler en espagnol dans une université très différente de celles que je connaissais m'a obligée à être plus claire et plus directe, et à poser mes questions même quand ce n'était pas naturel pour moi.</p>
     </div>
 
   </div>
@@ -156,23 +166,21 @@
   <!-- ─── NAV PROJETS ─── -->
 
   <div class="proj-nav">
-    <a href="projet4.html" class="proj-nav-item">
-      <span class="proj-nav-dir">← Projet précédent</span>
-      <span class="proj-nav-name">Identité graphique WES</span>
+    <a href="../index.html#projets" class="proj-nav-item">
+      <span class="proj-nav-dir">← Retour</span>
+      <span class="proj-nav-name">Tous les projets</span>
     </a>
-    <a href="../index.html" class="proj-nav-item" style="text-align:right">
+    <a href="projet2.html" class="proj-nav-item" style="text-align:right">
       <span class="proj-nav-dir">Projet suivant →</span>
-      <span class="proj-nav-name">Retour accueil</span>
+      <span class="proj-nav-name">Maitéoù?</span>
     </a>
   </div>
-  
-  
 
   <!-- ─── FOOTER ─── -->
   <footer>
     <span class="footer-logo">Camille Vignes</span>
-    <p>Mai 2026</p>
-    <p>Etudiante Ingénieure Design & Cognitique</p>
+    <p>Octobre 2026</p>
+    <p>Élève-ingénieure en cognitique · ENSC – Bordeaux INP</p>
   </footer>
 
 </body>
